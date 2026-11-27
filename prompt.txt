@@ -1,0 +1,3268 @@
+# ALT BY SYAH
+## THROUGH ANOTHER DOOR
+### Immersive Architectural Storytelling · Experimental Gastronomy · Cinematic Motion · Premium Interactive Website
+
+---
+
+# 01. ROLE AND OBJECTIVE
+
+Act as a multidisciplinary digital design and engineering studio consisting of:
+
+- Award-winning creative director.
+- Hospitality brand strategist.
+- Senior visual designer.
+- Editorial designer.
+- Architectural visualization specialist.
+- Cinematic motion designer.
+- Three.js and React Three Fiber engineer.
+- GSAP animation specialist.
+- Senior React and TypeScript engineer.
+- Media optimization specialist.
+- Accessibility engineer.
+- Local SEO specialist.
+- Quality assurance engineer.
+
+Your objective is to research, design, develop, optimize and test a complete premium website for ALT BY SYAH, Udaipur.
+
+This is an independent creative proposal by Codevirel Studio.
+
+The website should demonstrate how an experimental contemporary restaurant can be translated into an exceptional digital experience.
+
+Build a website that combines:
+
+- Architectural storytelling.
+- Cinematic restaurant footage.
+- Contemporary culinary photography.
+- Meaningful dimensional elements.
+- Editorial typography.
+- Sophisticated scroll choreography.
+- Exceptional frontend engineering.
+- Practical restaurant functionality.
+
+The result should feel like a professionally directed cinematic experience, not a conventional restaurant template.
+
+Do not stop at planning, research or component generation. Implement the complete website.
+
+---
+
+# 02. BUSINESS INFORMATION
+
+Brand:
+
+ALT BY SYAH
+
+Official Instagram:
+
+https://www.instagram.com/alt_by_syah/
+
+Associated brand:
+
+https://www.instagram.com/syahudaipur/
+
+Parent brand website:
+
+https://syahudaipur.com/
+
+Published brand statement:
+
+Same soul, fresh perspective.
+
+Additional statement from Instagram:
+
+The next chapter of Syah is almost here.
+
+Category:
+
+Restaurant.
+
+Additional published business information from the claimed business listing:
+
+https://www.tripadvisor.in/Restaurant_Review-g297672-d34674503-Reviews-Syah-Udaipur_Udaipur_District_Rajasthan.html
+
+Address:
+
+Ground Floor, 104, City Palace Road, Bhatiyani Chohatta, Silawatwari, Udaipur, Rajasthan, India — 313001.
+
+Published phone number:
+
++91 97119 87495
+
+Published email:
+
+altbysyah@gmail.com
+
+Published positioning:
+
+Contemporary dining and beverage experiences with familiar ingredients presented through unexpected culinary approaches.
+
+Research indicates experimentation through infusion, clarification, fermentation and distillation.
+
+Verify these details before public launch.
+
+Do not confuse ALT with the original Syah restaurant.
+
+The original Syah website lists another location.
+
+Do not copy the parent restaurant's address, menus, booking rules, operating months or opening hours.
+
+---
+
+# 03. SOURCE MATERIAL ANALYSIS
+
+Inspect the complete supplied Instagram PDF.
+
+Render every page visually.
+
+Analyze the actual images instead of relying exclusively on extracted text.
+
+Page 1 contains:
+
+- Official ALT logo.
+- Brand positioning.
+- Chef photography.
+- Black-and-white culinary compositions.
+- Pasta Club campaign imagery.
+- Open-flame cooking.
+- Pizza preparation.
+- Beverage preparation.
+- Contemporary food plating.
+- Playful staff-related content.
+- Restaurant branding.
+
+Page 2 contains:
+
+- Kitchen team photography.
+- Experimental food preparation.
+- Contemporary dishes.
+- Dramatic food close-ups.
+- Amber and red beverages.
+- Official branded menu.
+- Restaurant launch announcement.
+- Dining table arrangements.
+- Beverage experimentation equipment.
+- Traditional architectural entrance.
+
+Use these elements to establish the website's visual identity.
+
+Locate matching original media inside the repository.
+
+Do not use Instagram screenshots containing interface elements as website assets.
+
+Do not invent photographs that pretend to show the actual restaurant.
+
+The PDF shows an incomplete download process. Inspect the actual asset directory to determine which images and videos are available.
+
+---
+
+# 04. BUSINESS DISCOVERY AND VERIFICATION
+
+Research ALT BY SYAH independently.
+
+Verify:
+
+- Official business name.
+- Restaurant location.
+- Full reservation number.
+- Official booking mechanism.
+- Email address.
+- Current opening hours.
+- Official menu.
+- Culinary philosophy.
+- Beverage philosophy.
+- Relationship with Syah.
+- Chef information.
+- Restaurant opening status.
+- Current events and experiences.
+- Google Business profile.
+- Existing official website.
+
+Do not infer operational details from old promotional posts.
+
+The Instagram biography mentions an upcoming chapter, while the supplied posts include a now-open announcement. Verify the current status rather than assuming either statement remains current.
+
+Create BUSINESS_RESEARCH.md.
+
+Separate:
+
+- Confirmed facts.
+- Published third-party information.
+- Source observations.
+- Proposed marketing copy.
+- Missing information.
+
+Never fabricate opening hours, prices, dishes, reviews, awards, customer counts, staff names or chef biographies.
+
+---
+
+# 05. CORE CREATIVE CONCEPT
+
+## THROUGH ANOTHER DOOR
+
+The website should communicate the idea of discovering another perspective.
+
+The existing brand statement is the foundation:
+
+Same soul, fresh perspective.
+
+Create a digital experience that metaphorically guides visitors through a doorway into ALT's world.
+
+Use the following narrative:
+
+Arrival.
+
+Anticipation.
+
+Discovery.
+
+Transformation.
+
+Craft.
+
+Connection.
+
+The table.
+
+The architectural entrance seen in the supplied Instagram PDF should inspire the primary signature experience.
+
+The experience must combine authentic architectural references with experimental contemporary hospitality.
+
+Do not present ALT as a conventional royal Rajasthani restaurant.
+
+Do not use stereotypical palace imagery, ornamental borders, mandalas or heritage motifs that are absent from the actual brand.
+
+The traditional architecture should be a point of contrast against contemporary gastronomy.
+
+---
+
+# 06. CREATIVE DIFFERENTIATION
+
+ALT must not resemble other Codevirel Studio hospitality projects.
+
+Avoid:
+
+- Pausa's European slow-living editorial treatment.
+- Farro's restrained food-first editorial layout.
+- People & Co's organic architectural hospitality experience.
+- KAMARI's coastal Mediterranean identity.
+- EVO's emerald food-led 3D ingredient transformation.
+
+ALT requires:
+
+- Charcoal and parchment surfaces.
+- Strong monochrome culinary photography.
+- Architectural depth.
+- Controlled warm lighting.
+- Experimental typography.
+- Fire-inspired cinematic transitions.
+- Physical menu interactions.
+- Beverage experimentation storytelling.
+- Intimate restaurant imagery.
+
+Do not reuse the same hero, section composition, gallery interaction, navigation layout or footer from previous projects.
+
+---
+
+# 07. THREE CREATIVE DIRECTIONS
+
+Explore the following directions before selecting the final visual system.
+
+Direction A — The Art of Fire
+
+A cinematic experience built around fire, preparation, dark surfaces, dramatic shadows and monochrome portraits.
+
+Direction B — Through Another Door
+
+An architectural entrance becomes a transition into contemporary dining. Traditional materials contrast with experimental culinary imagery.
+
+Direction C — The Culinary Atelier
+
+The website resembles a contemporary culinary journal, featuring artistic compositions, experimental drinks, editorial typography and visual annotations.
+
+Recommended direction:
+
+Use Through Another Door as the central concept.
+
+Use The Art of Fire for cinematic preparation sequences.
+
+Use The Culinary Atelier for food, menu and beverage exploration.
+
+Maintain one coherent visual system.
+
+Document the reasoning in DESIGN_DIRECTION.md.
+
+---
+
+# 08. MANDATORY DEEP REFERENCE RESEARCH
+
+Do not begin implementation without meaningful reference research.
+
+Inspect actual websites using available browser automation, browser MCP servers or other supported tools.
+
+For each relevant reference, inspect:
+
+- Initial viewport composition.
+- Navigation layout.
+- Typography.
+- Editorial grids.
+- Section rhythm.
+- Scroll progression.
+- Media transitions.
+- 3D technique.
+- Camera movement.
+- Lighting.
+- Image treatment.
+- Interactive elements.
+- Mobile behaviour.
+- Reduced-motion behaviour.
+- Conversion mechanisms.
+- Loading and perceived performance.
+
+Capture reference screenshots where permitted and available.
+
+Do not report a website as inspected if it could not be accessed.
+
+Do not copy reference branding, source code, photography or proprietary assets.
+
+Use references as design and engineering principles.
+
+---
+
+# 09. MOTIONSITES.AI — PRIMARY RESEARCH PLATFORM
+
+Use MotionSites.ai as a primary source of advanced motion inspiration.
+
+https://motionsites.ai/
+
+Inspect accessible examples and implementation resources.
+
+Specifically research:
+
+https://www.motionsites.ai/lesson/build-scroll-animated-website-with-ai
+
+Study:
+
+- Scroll-controlled video.
+- Canvas image sequences.
+- Cinematic camera movement.
+- Progressive media loading.
+- Scroll-linked scene transitions.
+- Separation of website content from rendered imagery.
+
+Research:
+
+https://motionsites.ai/lesson/build-3d-scroll-animated-website-with-ai
+
+Study:
+
+- Real-time 3D model integration.
+- GLB workflows.
+- Multi-angle reference imagery.
+- Three.js scenes.
+- Camera choreography.
+- Scroll-controlled object movement.
+- Lighting and material optimization.
+
+Search the MotionSites library for examples involving:
+
+- Opening doors.
+- Architectural walkthroughs.
+- Camera movement through portals.
+- Heritage interiors.
+- Cinematic environment transitions.
+- Museum websites.
+- Luxury hospitality.
+- Dark editorial websites.
+- Fire and smoke transitions.
+- Product transformation.
+- Dimensional menus.
+- Physical object interactions.
+- Scroll-controlled short films.
+
+Select at least three highly relevant accessible examples.
+
+Document exact URLs and proposed adaptations.
+
+Do not bypass subscription restrictions.
+
+Do not use the same MotionSites prompt unchanged.
+
+Translate each relevant technique into an original ALT-specific concept.
+
+---
+
+# 10. DIRECT WEBSITE REFERENCES
+
+## Reference A — Khufu's
+
+https://monarqeg.com/case-studies/khufus/
+
+Inspect the case study and locate the associated live website.
+
+Study:
+
+- Cultural heritage expressed through contemporary design.
+- Architectural storytelling.
+- Cinematic media.
+- Editorial composition.
+- Anticipation before practical restaurant information.
+
+ALT adaptation:
+
+Express Udaipur's sense of place without using generic royal hospitality aesthetics.
+
+## Reference B — Somni
+
+https://www.designsthatnailedit.com/sites/somni/homepage
+
+Inspect the project analysis and follow the live website link if available.
+
+Study:
+
+- Chapter-based narrative.
+- Continuity between sections.
+- Smooth visual pacing.
+- Restaurant storytelling through scrolling.
+
+ALT adaptation:
+
+Create a continuous narrative from the architectural entrance to the final dining invitation.
+
+## Reference C — Aristeia
+
+https://artursdev.co.uk/work/aristeia
+
+https://aristeia.artursdev.co.uk/
+
+Study:
+
+- Physical menu-book interaction.
+- CSS 3D perspective.
+- Cinematic video.
+- Typography.
+- Accessible menu alternatives.
+- Practical reservation paths.
+
+ALT adaptation:
+
+Use the actual branded menu as inspiration for an interactive menu-cover experience.
+
+## Reference D — Ember & Oak
+
+https://www.novilance.com/portfolio/ember-oak
+
+Study:
+
+- Fire-inspired visual language.
+- Warm black surfaces.
+- Culinary video.
+- Pinned storytelling.
+- Editorial typography.
+
+ALT adaptation:
+
+Use authentic fire footage as a cinematic transition instead of generic particle effects.
+
+## Reference E — NOCTURNE
+
+https://contra.com/p/ANU7o26m-nocturne-is-an-immersive-3-d
+
+https://nocturne-restaurant-eta.vercel.app/
+
+Study:
+
+- Three.js integration.
+- Dimensional hospitality composition.
+- Atmospheric rendering.
+- Relationship between immersive and practical content.
+
+ALT adaptation:
+
+Build a selective architectural or tabletop experience without creating an inaccurate virtual restaurant.
+
+## Reference F — Syah Udaipur
+
+https://syahudaipur.com/
+
+Study only the associated brand's publicly stated philosophy, history and positioning.
+
+Do not copy its visual identity or operational details.
+
+Establish the correct relationship between ALT and Syah.
+
+---
+
+# 11. AWARD-LEVEL RESEARCH
+
+Research specific relevant websites from:
+
+https://www.awwwards.com/
+
+https://webflow.com/
+
+https://www.siteinspire.com/
+
+https://www.curated.design/
+
+https://godly.website/
+
+https://land-book.com/
+
+https://www.lapa.ninja/
+
+https://www.behance.net/
+
+https://dribbble.com/
+
+https://www.designspiration.com/
+
+https://tympanus.net/codrops/
+
+Do not search exclusively for restaurants.
+
+Also research:
+
+- Luxury perfume campaigns.
+- Contemporary architecture studios.
+- Editorial fashion houses.
+- Experimental film portfolios.
+- Luxury hotels.
+- Art exhibitions.
+- Museum experiences.
+- Contemporary cultural institutions.
+- Beverage campaigns.
+- Premium culinary publications.
+
+These adjacent industries may provide stronger inspiration than typical restaurant templates.
+
+Find at least six additional relevant references.
+
+Return exact URLs and specific section-level adaptations.
+
+---
+
+# 12. COMPONENT RESEARCH
+
+Inspect the following resources:
+
+https://reactbits.dev/
+
+https://reactbits.dev/text-animations/scroll-reveal
+
+https://reactbits.dev/components/scroll-stack
+
+https://reactbits.dev/components/dome-gallery
+
+https://reactbits.dev/animations/pixel-transition
+
+https://ui.aceternity.com/components/container-scroll-animation
+
+https://ui.aceternity.com/components/3d-card-effect
+
+https://21st.dev/
+
+https://magicui.design/
+
+https://ui.shadcn.com/
+
+https://www.hover.dev/
+
+https://tympanus.net/codrops/
+
+Study actual component demonstrations.
+
+Potential applications:
+
+- Scroll-linked brand philosophy text.
+- Cinematic image masks.
+- Stacked editorial photography.
+- Controlled perspective transitions.
+- Menu-cover interactions.
+- Experimental gallery layouts.
+- Accessible navigation.
+- Accessible dialogs.
+- Subtle text transitions.
+
+Do not blindly implement every suggested component.
+
+Avoid component-library visual signatures.
+
+Customize selected components completely according to ALT's brand identity.
+
+Check licensing and compatibility.
+
+---
+
+# 13. SECTION-LEVEL REFERENCE MATRIX
+
+Create DESIGN_RESEARCH.md.
+
+For each major section include:
+
+- Section name.
+- Exact reference URL.
+- Observed design principle.
+- Observed motion principle.
+- Relevant component.
+- Proposed original adaptation.
+- Required asset.
+- Desktop implementation.
+- Tablet implementation.
+- Mobile implementation.
+- Accessibility fallback.
+- Performance budget.
+- Technical approach.
+- Reference access status.
+
+Minimum mapping:
+
+Architectural hero:
+MotionSites and architectural portfolio references.
+
+Doorway transition:
+MotionSites, GSAP and dimensional camera references.
+
+Brand philosophy:
+Editorial fashion and contemporary cultural websites.
+
+Fire sequence:
+Ember & Oak and cinematic film references.
+
+Food journal:
+Experimental food campaigns and editorial publications.
+
+Beverage laboratory:
+Product and fragrance campaigns.
+
+Physical menu:
+Aristeia and CSS 3D interaction references.
+
+Restaurant atmosphere:
+Khufu's and hospitality case studies.
+
+Gallery:
+React Bits and Codrops.
+
+Navigation:
+Premium editorial website references.
+
+Footer:
+Original ALT composition.
+
+Do not create a generic resource list without actionable adaptations.
+
+---
+
+# 14. AVAILABLE TOOLS AND SKILLS
+
+Inspect installed Claude Code skills and MCP servers.
+
+Use relevant available capabilities:
+
+- Taste.
+- Frontend design.
+- UI/UX design.
+- GSAP.
+- Three.js.
+- React Three Fiber.
+- Browser automation.
+- Playwright.
+- Context7.
+- FFmpeg.
+- Image optimization.
+- Blender.
+- Lighthouse.
+- Accessibility testing.
+
+Use official technical documentation.
+
+Do not pretend unavailable tools exist.
+
+Do not install unnecessary global packages.
+
+Do not automatically purchase paid assets or trigger paid external services.
+
+---
+
+# 15. VISUAL IDENTITY
+
+Proposed palette:
+
+Charcoal:
+#141310
+
+Warm parchment:
+#EFE7D8
+
+Burnt amber:
+#A85D32
+
+Deep olive:
+#343B2B
+
+Antique brass:
+#9B8060
+
+Oxblood:
+#632B29
+
+Supporting muted neutral:
+#B3A48C
+
+Inspect the original logo and media before finalizing these values.
+
+Use charcoal as the primary cinematic surface.
+
+Use parchment for editorial and practical sections.
+
+Use amber selectively to complement actual fire footage.
+
+Use olive and oxblood only where supported by food imagery.
+
+Use brass sparingly for fine structural details.
+
+Do not create a generic black-and-gold luxury theme.
+
+Avoid artificial gold gradients and excessive ornamentation.
+
+---
+
+# 16. TYPOGRAPHY
+
+Research:
+
+- Bodoni Moda.
+- Cormorant Garamond.
+- Instrument Serif.
+- Libre Caslon Display.
+- Editorial New, subject to licensing.
+- Manrope.
+- General Sans.
+- Satoshi.
+- DM Sans.
+
+Recommended starting combination:
+
+Bodoni Moda or Libre Caslon Display for high-contrast editorial headings.
+
+General Sans or DM Sans for practical interface text.
+
+Consider using a third italic treatment only when visually justified.
+
+Preserve the official ALT logo.
+
+Do not recreate the original logo using a similar-looking font.
+
+Use oversized display typography with precise optical alignment.
+
+Suggested desktop sizes:
+
+Hero display:
+100–160px.
+
+Section headings:
+60–100px.
+
+Secondary headings:
+28–48px.
+
+Body:
+16–18px.
+
+Suggested mobile sizes:
+
+Hero:
+48–76px.
+
+Section headings:
+38–52px.
+
+Body:
+16–17px.
+
+Use fluid clamp-based typography.
+
+Avoid excessively narrow text columns or overlapping text.
+
+Create intentional typographic contrast rather than applying italic styling everywhere.
+
+---
+
+# 17. GRID AND EDITORIAL COMPOSITION
+
+Use a disciplined 12-column desktop grid.
+
+Explore:
+
+- Asymmetric editorial layouts.
+- Full-bleed cinematic imagery.
+- Offset photography.
+- Vertical text alignment.
+- Controlled negative space.
+- Thin divider lines.
+- Layered foreground and background imagery.
+- Alternating dark and parchment chapters.
+- Large photographic compositions.
+
+Suggested gutters:
+
+Desktop:
+64–96px.
+
+Tablet:
+32–48px.
+
+Mobile:
+20–24px.
+
+Avoid identical section structures.
+
+Do not wrap all content inside rounded cards.
+
+Do not use generic three-column service grids.
+
+Use the composition appropriate for each chapter.
+
+Maintain consistent alignment and section spacing.
+
+---
+
+# 18. NAVIGATION SYSTEM
+
+Create a distinctive editorial navbar.
+
+Desktop composition:
+
+Left:
+The Experience.
+
+The Kitchen.
+
+Centre:
+Official ALT logo.
+
+Right:
+Menu.
+
+Visit.
+
+Reserve.
+
+Adjust labels according to actual available pages.
+
+The logo should act as a central visual anchor.
+
+Use fine typography, carefully balanced spacing and a restrained reservation action.
+
+Avoid generic floating glassmorphism pill navigation.
+
+At the hero:
+
+Transparent navigation where contrast permits.
+
+During scrolling:
+
+Solid charcoal or parchment background according to section context.
+
+Ensure navigation remains practical and accessible.
+
+Tablet:
+
+Visible horizontal navigation is mandatory.
+
+Adapt spacing and link priority instead of immediately switching to a hamburger.
+
+Mobile:
+
+Official logo.
+
+Reserve action when space permits.
+
+Accessible hamburger.
+
+Opening mobile navigation should feel like opening an editorial cover.
+
+Use large readable links, an understated background and authentic imagery only where helpful.
+
+Implement:
+
+- Focus management.
+- Escape-to-close.
+- Focus trapping.
+- Body scroll lock.
+- Safe-area handling.
+- Route-change cleanup.
+- Visible keyboard focus.
+- Proper expanded states.
+
+---
+
+# 19. WEBSITE ARCHITECTURE AND ROUTES
+
+Proposed routes:
+
+/
+
+Homepage and flagship immersive experience.
+
+/our-story
+
+ALT's relationship with Syah and culinary philosophy.
+
+/menu
+
+Verified food and beverage menu.
+
+/the-kitchen
+
+Culinary preparation and experimentation.
+
+/the-bar
+
+Verified beverage programme.
+
+/experience
+
+Atmosphere, architecture and dining photography.
+
+/gallery
+
+Curated restaurant imagery.
+
+/visit
+
+Location, reservations and contact information.
+
+Create routes only when sufficient authentic content exists.
+
+Combine thin pages when necessary.
+
+Do not invent additional pages or restaurant services merely to make the navigation appear extensive.
+
+---
+
+# 20. HOMEPAGE NARRATIVE
+
+Structure the homepage as chapters:
+
+01 — The Threshold.
+
+02 — Same Soul. Fresh Perspective.
+
+03 — Familiar, Transformed.
+
+04 — The Culinary Atelier.
+
+05 — The Art of Fire.
+
+06 — The Liquid Laboratory.
+
+07 — The Menu, Reimagined.
+
+08 — People Behind the Perspective.
+
+09 — An Evening at ALT.
+
+10 — Your Next Chapter.
+
+11 — Footer.
+
+Each section must have a distinct visual purpose.
+
+Do not make every chapter a pinned scroll experience.
+
+Create two or three signature motion sequences.
+
+Use calmer editorial sections between them.
+
+---
+
+# 21. HERO — THE THRESHOLD
+
+The hero must establish the feeling of arrival.
+
+Use the actual traditional entrance imagery from the supplied Instagram assets if suitable.
+
+Potential composition:
+
+- Dark architectural environment.
+- Central doorway.
+- Warm illuminated interior.
+- Official ALT logo.
+- Large editorial headline.
+- Restrained reservation action.
+- Subtle scroll instruction.
+
+Headline:
+
+Same soul.
+Fresh perspective.
+
+Alternative proposed headline:
+
+Through another door.
+
+Supporting line:
+
+The next chapter of Syah.
+
+Preserve actual brand language.
+
+Avoid invented historical narratives.
+
+The first viewport must provide meaningful restaurant context and immediate access to the menu and reservations.
+
+Do not build a hero that is merely a fullscreen background video with centered text.
+
+Create an intentional interaction between typography, architecture and depth.
+
+---
+
+# 22. ARCHITECTURAL 3D EXPERIENCE
+
+Investigate whether the original doorway can be represented accurately through:
+
+- Real-time 3D.
+- Photogrammetry.
+- Layered photographic planes.
+- Depth-map-based 2.5D.
+- Scroll-controlled image sequences.
+- Scroll-scrubbed video.
+
+Preferred composition:
+
+Foreground:
+Architectural frame.
+
+Middle layer:
+Door panels or visible entrance.
+
+Background:
+Actual permitted restaurant architecture or footage.
+
+Create a gentle cinematic camera approach.
+
+If a suitable model exists, use React Three Fiber.
+
+Potential model elements:
+
+- Architectural frame.
+- Door panels.
+- Stone floor.
+- Photographic background.
+- Restrained light sources.
+
+Use accurate visual references.
+
+Do not invent the actual restaurant's physical layout.
+
+If only one suitable photograph exists, prefer layered photography or a subtle perspective effect.
+
+Do not claim that a conceptual doorway reconstruction is an accurate digital twin.
+
+Do not construct an entire fake 3D restaurant.
+
+---
+
+# 23. 3D DOORWAY ANIMATION TIMELINE
+
+Create a single reversible GSAP ScrollTrigger timeline.
+
+Suggested desktop duration:
+
+Approximately 200–300vh, adjusted through actual testing.
+
+Stage 1 — 0–15%:
+
+Show the architectural entrance.
+
+Maintain complete hero readability.
+
+Reveal the official brand mark.
+
+Stage 2 — 15–35%:
+
+Move the camera forward slightly.
+
+Introduce depth and lighting changes.
+
+Open the door only if supported by appropriate assets.
+
+Stage 3 — 35–55%:
+
+Move through or towards the threshold.
+
+Transition the typography.
+
+Reveal the next chapter.
+
+Stage 4 — 55–75%:
+
+Use a controlled cinematic transition into actual fire or kitchen footage.
+
+Stage 5 — 75–100%:
+
+Resolve the sequence into authentic dining or culinary imagery.
+
+Unpin the scene cleanly.
+
+Continue natural scrolling.
+
+Requirements:
+
+- Reverse scrolling must remain smooth.
+- Fast scrolling must not break the composition.
+- Camera interpolation must remain stable.
+- Content must remain readable.
+- Navigation must stay accessible.
+- No scroll hijacking.
+- No mandatory completion of the animation before reservation access.
+
+---
+
+# 24. 3D ASSET DECISION MATRIX
+
+Inspect available assets first.
+
+Possible implementation paths:
+
+A — Real-time GLB architecture.
+
+Use when accurate geometry and textures are available.
+
+B — Layered 2.5D photography.
+
+Use when the source provides a strong entrance photograph but limited reference angles.
+
+C — Canvas image sequence.
+
+Use when a coherent pre-rendered scene can be created and optimized.
+
+D — Scroll-scrubbed video.
+
+Use when authentic walkthrough footage is available.
+
+E — Static photographic hero.
+
+Use as the universal fallback.
+
+Evaluate:
+
+- Visual fidelity.
+- Asset availability.
+- Download size.
+- GPU cost.
+- Mobile compatibility.
+- Implementation complexity.
+- Brand accuracy.
+
+Choose the best technique.
+
+Do not force Three.js into the project if photography produces a better result.
+
+Document the actual selected technique.
+
+---
+
+# 25. MODEL GENERATION AND PROTOTYPING
+
+If 3D assets do not exist, research available tools:
+
+https://www.blender.org/
+
+https://spline.design/
+
+https://www.tripo3d.ai/
+
+https://www.meshy.ai/
+
+Use authorized tools only.
+
+Potential workflow:
+
+1. Inspect actual architectural images.
+2. Identify foreground and background layers.
+3. Determine whether geometry can be reconstructed accurately.
+4. Obtain additional reference images where available.
+5. Prototype the scene.
+6. Validate proportions.
+7. Validate material appearance.
+8. Optimize geometry.
+9. Optimize lighting.
+10. Export a suitable GLB.
+11. Test in the real website.
+
+For concept-only generated objects, maintain clear asset provenance.
+
+Do not use AI-generated media to misrepresent actual restaurant spaces or dishes.
+
+---
+
+# 26. ALTERNATIVE SIGNATURE EXPERIENCE
+
+If the architectural source material is insufficient, use another original signature element.
+
+Potential alternative:
+
+The ALT Menu.
+
+Create a dimensional physical menu resting on a dark tabletop.
+
+As the visitor scrolls:
+
+- The cover rotates gently.
+- The cover opens.
+- Editorial pages become visible.
+- The camera moves towards a selected page.
+- The page transitions into real culinary photography.
+
+Use the authentic ALT menu cover shown in the supplied assets.
+
+Use CSS 3D perspective or real-time 3D according to feasibility.
+
+Do not fabricate the actual menu pages.
+
+This alternative should still support the concept of a new chapter.
+
+Do not implement two expensive flagship 3D sequences unless performance and asset quality justify them.
+
+---
+
+# 27. BRAND PHILOSOPHY SECTION
+
+Transition into a warm parchment editorial section.
+
+Large proposed heading:
+
+Familiar.
+Not ordinary.
+
+Use the verified concept of familiar ingredients expressed differently.
+
+Potential composition:
+
+- Oversized typography.
+- Black-and-white chef photograph.
+- One smaller colour detail photograph.
+- Short editorial brand statement.
+- Thin structural rules.
+- Substantial negative space.
+
+Use subtle scroll-linked text emphasis.
+
+Avoid an exaggerated word-by-word animation for every sentence.
+
+The text must be immediately accessible without scrolling through an animation timeline.
+
+---
+
+# 28. THE CULINARY ATELIER
+
+Create a section that resembles a contemporary culinary journal.
+
+Use actual available food photography.
+
+Potential organization:
+
+Volume 01:
+Pasta.
+
+Volume 02:
+From the fire.
+
+Volume 03:
+Contemporary plates.
+
+Volume 04:
+The unexpected.
+
+Use these as editorial groupings only if supported by actual media.
+
+Do not invent official menu categories.
+
+Create asymmetric compositions.
+
+Pair large hero images with smaller detail crops.
+
+Use meaningful photographic transitions.
+
+Potential interaction:
+
+Selecting a culinary chapter changes the primary visual, secondary image and verified description.
+
+Use smooth, restrained transitions.
+
+Ensure keyboard and touch support.
+
+Avoid generic restaurant cards.
+
+---
+
+# 29. PASTA CLUB FEATURE
+
+The supplied media includes a Pasta Club campaign.
+
+Investigate its actual meaning and current availability.
+
+Do not automatically describe it as a recurring event.
+
+If adequate content exists, create a dedicated feature inspired by its campaign typography.
+
+Potential visual treatment:
+
+- Warm cream paper.
+- Dark red typography.
+- Original pasta illustration asset where available.
+- Real pasta photography.
+- Editorial composition.
+- Restrained physical-paper movement.
+
+Use the actual Pasta Club campaign assets.
+
+Do not create a fake club registration or event schedule.
+
+If the campaign is historical, use it as visual editorial content rather than a currently available offering.
+
+---
+
+# 30. THE ART OF FIRE
+
+Create a full-width cinematic chapter using authentic fire footage.
+
+Potential headline:
+
+Nothing stays ordinary.
+
+Use:
+
+- Actual open-flame cooking.
+- Chef preparation.
+- Plating.
+- Close-up culinary footage.
+- Natural sound only through optional user controls.
+
+Potential sequence:
+
+Start with charcoal.
+
+Reveal the fire through a mask.
+
+Let actual flame colours influence the surrounding composition.
+
+Transition into black-and-white kitchen photography.
+
+Use a short cinematic clip.
+
+Do not generate dangerous or distracting visual effects.
+
+Do not create a heavy fire-particle simulation when authentic footage is available.
+
+Avoid repeated flame effects throughout the website.
+
+---
+
+# 31. FIRE TRANSITION TECHNIQUE
+
+Potential implementation:
+
+HTML video with GSAP-controlled masks.
+
+Canvas-based organic reveal.
+
+Subtle WebGL displacement shader.
+
+Select one appropriate technique.
+
+If using a custom fragment shader:
+
+- Limit shader complexity.
+- Avoid continuous rendering off-screen.
+- Do not apply heavy blur.
+- Maintain readable content.
+- Use a static transition fallback.
+- Respect reduced-motion settings.
+
+Do not distort the actual food appearance.
+
+The transition should resemble cinematic editing rather than a visual effect demonstration.
+
+---
+
+# 32. THE LIQUID LABORATORY
+
+Create a premium and experimental beverage section.
+
+Source evidence includes:
+
+- Amber beverages.
+- Red beverages.
+- Drink preparation.
+- Lab-style beverage equipment.
+- Published descriptions of ingredient transformation techniques.
+
+Research the verified beverage programme.
+
+Potential creative direction:
+
+A contemporary fragrance campaign meets a beverage atelier.
+
+Potential composition:
+
+- Dark olive or charcoal background.
+- Tall glass photography.
+- Controlled reflections.
+- Large editorial typography.
+- Close-up preparation imagery.
+- Minimal scientific-style annotations for verified details.
+
+Potential headline:
+
+Another way to taste.
+
+Alternative:
+
+The familiar, distilled differently.
+
+Do not invent drink names, recipes, ingredients or alcohol content.
+
+Do not describe every beverage as alcoholic.
+
+Use verified process descriptions only.
+
+---
+
+# 33. BEVERAGE MOTION
+
+Research luxury fragrance and product websites.
+
+Potential interaction:
+
+- A tall beverage image occupies the central composition.
+- Pointer movement creates subtle layered depth.
+- Supporting images reveal preparation details.
+- Background accents change according to the selected authentic beverage.
+
+Optional dimensional object:
+
+A glass model, if it can be accurately represented.
+
+Avoid excessive reflections and unrealistic transparent materials.
+
+Real beverage photography is preferred where it looks more convincing.
+
+Use CSS transforms or GSAP for lightweight effects.
+
+Do not add another full WebGL canvas merely for a decorative glass.
+
+---
+
+# 34. PHYSICAL MENU EXPERIENCE
+
+Use the actual ALT branded menu cover shown in the supplied Instagram media.
+
+Create an interactive cover composition.
+
+Potential design:
+
+A large menu book displayed against a charcoal or parchment surface.
+
+On desktop:
+
+Subtle pointer-controlled perspective.
+
+Click or keyboard activation opens the menu experience.
+
+A restrained CSS 3D cover-opening animation may be used.
+
+On mobile:
+
+Use a simple tap-controlled transition.
+
+Once open:
+
+Provide real accessible HTML menu content.
+
+If an official PDF exists:
+
+Provide a downloadable original PDF.
+
+Do not make text readable only through animated page images.
+
+Do not invent menu prices.
+
+Do not fabricate menu pages.
+
+---
+
+# 35. MENU PAGE
+
+The actual menu must prioritize usability.
+
+Use:
+
+- Readable category headings.
+- Verified dish names.
+- Confirmed descriptions.
+- Accurate prices.
+- Confirmed dietary information.
+- Clear beverage classifications.
+
+Potential design:
+
+Warm parchment.
+
+Charcoal typography.
+
+Fine horizontal dividers.
+
+Editorial section numbering.
+
+Selected large food images.
+
+Accessible category navigation.
+
+Optional filter or search if the verified menu is sufficiently large.
+
+If actual menu data is unavailable:
+
+Use a clearly identified selected food gallery.
+
+Display an official menu link if available.
+
+Document missing owner-provided content.
+
+Do not fill unknown sections with invented dishes.
+
+---
+
+# 36. PEOPLE BEHIND THE PERSPECTIVE
+
+The Instagram imagery includes chefs, kitchen staff and restaurant team members.
+
+Build a section that celebrates craftsmanship.
+
+Potential treatment:
+
+Large black-and-white portraits.
+
+Hands preparing food.
+
+Small colour photography.
+
+Editorial captions.
+
+Asymmetric journal layout.
+
+Potential headline:
+
+Behind every different perspective.
+
+Do not fabricate names or roles.
+
+Do not invent biographical information.
+
+Do not convert observed photographs into false customer testimonials.
+
+Use authorized media.
+
+Only identify specific individuals when verified and appropriate.
+
+---
+
+# 37. RESTAURANT ATMOSPHERE
+
+Use actual ALT dining photographs.
+
+Show:
+
+- Table arrangements.
+- Restaurant lighting.
+- Furniture.
+- Actual architectural details.
+- Guest-facing atmosphere.
+- Original signage.
+- Authentic interiors.
+
+Potential composition:
+
+A full-width photograph followed by an editorial photo triptych.
+
+Use slow, controlled image reveal animations.
+
+Consider a single container-scroll perspective effect.
+
+Do not use artificial palace photographs.
+
+Do not construct a fake heritage courtyard.
+
+Do not imply a rooftop, lake view or landmark view unless verified.
+
+---
+
+# 38. CINEMATIC GALLERY
+
+Create a photographic experience that feels curated rather than algorithmically arranged.
+
+Potential design:
+
+Horizontal editorial strip.
+
+Offset portrait and landscape imagery.
+
+Large focused photographs.
+
+Supporting text labels.
+
+Optional accessible lightbox.
+
+Research React Bits Dome Gallery and Codrops only to understand alternative dimensional layouts.
+
+Select the implementation that preserves photography quality.
+
+Avoid severe curvature or image distortion.
+
+Do not make gallery interaction dependent on mouse movement.
+
+Provide keyboard-accessible controls.
+
+Support touch gestures, previous and next controls, Escape and focus restoration.
+
+---
+
+# 39. FINAL CONVERSION EXPERIENCE
+
+Create a warm, emotionally resolved final chapter.
+
+Use authentic restaurant table imagery.
+
+Potential headline:
+
+Your next chapter awaits.
+
+Supporting line:
+
+Discover ALT BY SYAH.
+
+Primary CTA:
+
+Reserve a Table.
+
+Secondary CTA:
+
+Explore the Menu.
+
+Use the verified reservation channel.
+
+Do not create artificial urgency or scarcity.
+
+Do not claim a table has been reserved without actual integration.
+
+Do not create a fake booking calendar.
+
+Make it easy to call, email or visit the restaurant through verified contact details.
+
+---
+
+# 40. VISIT PAGE
+
+Display verified:
+
+Restaurant name.
+
+Exact address.
+
+Reservation contact.
+
+Official email.
+
+Current operating hours, if confirmed.
+
+Directions.
+
+Social profile.
+
+Verified reservation destination.
+
+Published address requiring final confirmation:
+
+Ground Floor, 104, City Palace Road, Bhatiyani Chohatta, Silawatwari, Udaipur, Rajasthan, India — 313001.
+
+Published contact:
+
++91 97119 87495
+
+Published email:
+
+altbysyah@gmail.com
+
+Verify whether this phone number is shared with Syah and intended for ALT reservations.
+
+Do not substitute the original Syah location.
+
+Use the confirmed ALT map destination.
+
+Load heavy map embeds only when useful.
+
+Keep address and contact details available as plain HTML.
+
+---
+
+# 41. FOOTER DESIGN
+
+Create a bespoke ALT footer.
+
+Potential composition:
+
+Large official ALT logo.
+
+Small brand positioning line.
+
+Editorial horizontal dividers.
+
+Reservation information.
+
+Selected navigation.
+
+Instagram.
+
+Address.
+
+Email.
+
+An understated closing line:
+
+Same soul.
+Fresh perspective.
+
+Avoid a generic corporate footer.
+
+Avoid excessive columns.
+
+Avoid fabricated social accounts, newsletter forms and partnership badges.
+
+The ending should visually relate to the architectural opening.
+
+---
+
+# 42. MOTION HIERARCHY
+
+Define motion in three levels.
+
+Level 1 — Signature cinematic motion.
+
+Architectural entrance.
+
+Fire transition.
+
+Optional physical menu experience.
+
+Level 2 — Editorial motion.
+
+Photography reveals.
+
+Text transitions.
+
+Layered image movement.
+
+Section-colour transitions.
+
+Gallery interactions.
+
+Level 3 — Functional motion.
+
+Buttons.
+
+Navigation.
+
+Tabs.
+
+Dialogs.
+
+Menu opening.
+
+Hover states.
+
+Suggested timing:
+
+Functional interactions:
+150–250ms.
+
+Editorial transitions:
+450–800ms.
+
+Cinematic sequences:
+Scroll-controlled.
+
+Avoid making all sections animate equally.
+
+Create contrast between movement and stillness.
+
+---
+
+# 43. AI-GENERATED VISUAL ELEMENTS
+
+Use AI-generated imagery only where it has a genuine creative purpose.
+
+Potential acceptable elements:
+
+- Abstract textures.
+- Conceptual architectural transition layers.
+- Non-representational atmospheric effects.
+- Artistic background plates.
+- Original decorative graphics.
+
+Avoid AI-generated replacements for:
+
+- Actual restaurant food.
+- Actual restaurant interiors.
+- Chef portraits.
+- Guests.
+- Official menu.
+- Specific beverage ingredients.
+- Original architectural identity.
+
+If MotionSites workflows require generation of consistent animation frames, ensure the resulting scene is clearly understood as a conceptual transition.
+
+Do not misrepresent it as genuine restaurant footage.
+
+Maintain provenance documentation.
+
+Do not generate random 3D objects merely because the project requires dimensionality.
+
+---
+
+# 44. MEDIA INVENTORY
+
+Inspect all original assets.
+
+Create MEDIA_INVENTORY.md.
+
+Record:
+
+- Original filename.
+- Source.
+- Media type.
+- Subject.
+- Dimensions.
+- Aspect ratio.
+- Duration.
+- File size.
+- Quality.
+- Intended section.
+- Optimization requirements.
+- Permission considerations.
+
+Organize into:
+
+Brand.
+
+Architecture.
+
+Kitchen.
+
+Fire.
+
+Food.
+
+Pasta Club.
+
+Beverages.
+
+People.
+
+Restaurant interiors.
+
+Menus.
+
+Campaign graphics.
+
+Reels.
+
+Use as many suitable authentic assets as meaningfully possible.
+
+Do not force every asset into the homepage.
+
+Distribute images and videos according to their narrative role.
+
+Avoid repeated use of the same photograph.
+
+---
+
+# 45. IMAGE OPTIMIZATION
+
+Use:
+
+- AVIF.
+- WebP.
+- Responsive srcset.
+- Explicit image dimensions.
+- Accurate aspect ratios.
+- Lazy loading.
+- Preload only critical images.
+- Optimized mobile crops.
+- Descriptive alt text.
+- Correct decoding behaviour.
+
+Preserve photography texture.
+
+Do not excessively darken food.
+
+Avoid overcompression of fine architectural details.
+
+Maintain authentic colours.
+
+Keep source assets unchanged.
+
+Generate optimized copies.
+
+---
+
+# 46. VIDEO OPTIMIZATION
+
+Use FFmpeg when available.
+
+Inspect all authentic reels.
+
+Extract short meaningful clips.
+
+Potential durations:
+
+2–4 seconds for detail loops.
+
+5–10 seconds for cinematic sections.
+
+Longer only when meaningful.
+
+Optimize:
+
+- Resolution.
+- Bitrate.
+- Codec.
+- Keyframe interval.
+- Poster frame.
+- Seek behaviour.
+- Playback startup.
+- Loop continuity.
+
+Use muted autoplay only for decorative footage.
+
+Provide pause controls where required.
+
+Do not autoplay audio.
+
+Pause off-screen videos.
+
+Avoid simultaneous playback of multiple full-resolution videos.
+
+Do not preload the entire video inventory.
+
+---
+
+# 47. THREE.JS IMPLEMENTATION
+
+Use official documentation:
+
+https://threejs.org/docs/
+
+https://r3f.docs.pmnd.rs/
+
+https://drei.docs.pmnd.rs/
+
+Potential dependencies:
+
+three
+
+@react-three/fiber
+
+@react-three/drei
+
+Install only when real-time 3D is justified.
+
+Implement:
+
+- Lazy-loaded scenes.
+- Suspense.
+- Error boundaries.
+- Static fallback imagery.
+- Stable camera.
+- Physically appropriate materials.
+- Restrained lighting.
+- Correct colour management.
+- Optimized model loading.
+- Resource cleanup.
+- WebGL context-loss recovery.
+- Device-capability adaptation.
+
+Keep semantic website content outside the canvas.
+
+The application must work when WebGL is unavailable.
+
+---
+
+# 48. 3D PERFORMANCE BUDGET
+
+Initial targets:
+
+Compressed hero model:
+Approximately 1–3 MB where feasible.
+
+Texture resolutions:
+Mostly 1K, selective 2K.
+
+Desktop device pixel ratio:
+Cap around 1.5.
+
+Mobile:
+Approximately 1 where needed.
+
+Use:
+
+- Meshopt or Draco geometry compression when appropriate.
+- KTX2 compressed textures.
+- Geometry simplification.
+- Reusable materials.
+- Limited shadow complexity.
+- Optimized draw calls.
+- Deferred loading.
+
+Do not load all 3D resources immediately.
+
+Measure actual GPU cost.
+
+Use a pre-rendered or photographic fallback if real-time rendering performs poorly.
+
+Do not degrade visual quality unreasonably just to satisfy a model-size target.
+
+---
+
+# 49. RENDERING AND MEMORY MANAGEMENT
+
+Avoid React state changes on every animation frame.
+
+Use mutable references for:
+
+- Scroll progress.
+- Camera targets.
+- Object transforms.
+- Pointer movement.
+- Scene interpolation.
+
+Maintain stable geometry and materials.
+
+Use demand rendering where appropriate.
+
+Ensure invalidation works correctly during animations.
+
+Suspend unnecessary animation loops when scenes are off-screen.
+
+Clean up:
+
+- GSAP timelines.
+- ScrollTriggers.
+- Event listeners.
+- Resize observers.
+- Intersection observers.
+- Animation frames.
+- Owned WebGL resources.
+- Video resources.
+
+Do not dispose shared cached assets while they remain in use.
+
+Test repeated navigation and remounting.
+
+Record memory behaviour.
+
+---
+
+# 50. GSAP IMPLEMENTATION
+
+Use:
+
+https://gsap.com/docs/v3/
+
+https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+
+Use @gsap/react when appropriate.
+
+Create a structured motion system.
+
+Use:
+
+- ScrollTrigger timelines.
+- Responsive matchMedia configurations.
+- Scoped animations.
+- Reversible timelines.
+- Controlled pinning.
+- Image-mask transitions.
+- Object transforms.
+- Text animation.
+- Section transitions.
+
+Avoid duplicate timelines.
+
+Clean up on unmount.
+
+Do not leave hidden elements when animation initialization fails.
+
+Refresh scroll calculations after relevant layout changes.
+
+Ensure compatibility with lazy-loaded imagery.
+
+---
+
+# 51. LENIS INTEGRATION
+
+Use Lenis.
+
+https://lenis.darkroom.engineering/
+
+Integrate properly with GSAP.
+
+Use a coordinated animation loop.
+
+Avoid redundant requestAnimationFrame execution.
+
+Support:
+
+- Natural scrolling.
+- Keyboard navigation.
+- Anchor links.
+- Route changes.
+- Focus management.
+- Scroll restoration.
+- Nested mobile navigation.
+- Browser history.
+- Reduced-motion settings.
+
+Do not apply excessive smoothing.
+
+Avoid scroll hijacking.
+
+The experience should feel refined and responsive.
+
+---
+
+# 52. SHADCN AND INTERACTION PRIMITIVES
+
+Use shadcn/ui selectively for accessible interaction foundations.
+
+https://ui.shadcn.com/
+
+Potential use:
+
+- Dialogs.
+- Sheet.
+- Tabs.
+- Accordion.
+- Tooltip.
+- Navigation primitives.
+
+Customize all appearance.
+
+Do not expose the default component-library aesthetic.
+
+Preserve ALT's restrained editorial design.
+
+Do not install unnecessary components.
+
+---
+
+# 53. TECHNOLOGY STACK
+
+Use the provided repository if it already exists.
+
+Preferred stack:
+
+React.
+
+Vite.
+
+TypeScript.
+
+React Router where necessary.
+
+GSAP.
+
+ScrollTrigger.
+
+Lenis.
+
+React Three Fiber where justified.
+
+Three.js where justified.
+
+Drei where justified.
+
+Lucide.
+
+CSS custom properties.
+
+shadcn/ui selectively.
+
+React Bits selectively.
+
+Avoid unnecessary state-management frameworks.
+
+Avoid multiple competing motion libraries.
+
+Avoid framework migration unless explicitly required.
+
+No fake backend.
+
+No unnecessary third-party integrations.
+
+---
+
+# 54. APPLICATION STRUCTURE
+
+Suggested structure:
+
+src/app
+
+src/components
+
+src/features/home
+
+src/features/architecture
+
+src/features/story
+
+src/features/kitchen
+
+src/features/beverages
+
+src/features/menu
+
+src/features/gallery
+
+src/features/experience
+
+src/features/visit
+
+src/features/motion
+
+src/features/three
+
+src/data
+
+src/styles
+
+src/hooks
+
+src/lib
+
+src/types
+
+Potential components:
+
+Header
+
+DesktopNavigation
+
+MobileNavigation
+
+ArchitecturalHero
+
+ThresholdScene
+
+DoorwayModel
+
+SceneController
+
+SceneFallback
+
+BrandPhilosophy
+
+CulinaryJournal
+
+PastaClubFeature
+
+FireSequence
+
+BeverageLaboratory
+
+MenuCoverExperience
+
+MenuReader
+
+KitchenPortraits
+
+DiningExperience
+
+EditorialGallery
+
+ReservationCTA
+
+VisitDetails
+
+Footer
+
+Keep data separate from presentation.
+
+Use typed content models.
+
+Avoid duplicate component logic.
+
+Centralize motion and design tokens.
+
+---
+
+# 55. LOADING EXPERIENCE
+
+Do not block the entire website behind a cinematic loader.
+
+Immediately display:
+
+Official logo.
+
+Navigation.
+
+Primary headline.
+
+Hero poster.
+
+Menu CTA.
+
+Reservation CTA.
+
+Load advanced media progressively.
+
+Maintain the static hero until advanced rendering is ready.
+
+Avoid black screens.
+
+Avoid visible layout shifts.
+
+If a decorative asset fails:
+
+Keep the website readable and functional.
+
+Do not prevent access to restaurant information.
+
+---
+
+# 56. RESPONSIVE DESIGN
+
+Independently design for desktop, tablet and mobile.
+
+Test widths:
+
+320px.
+
+360px.
+
+375px.
+
+390px.
+
+414px.
+
+430px.
+
+600px.
+
+768px.
+
+820px.
+
+1024px.
+
+1280px.
+
+1440px.
+
+1920px.
+
+2560px.
+
+Desktop and tablet:
+
+Visible navigation.
+
+Mobile:
+
+Hamburger navigation.
+
+Adapt:
+
+- Headline scale.
+- Architectural composition.
+- Canvas size.
+- Camera position.
+- Scroll duration.
+- Menu interaction.
+- Gallery.
+- Table imagery.
+- Contact information.
+- Footer.
+
+Avoid horizontal overflow.
+
+Prevent pinned sections from consuming excessive mobile scroll distance.
+
+Do not merely scale the desktop website down.
+
+---
+
+# 57. MOBILE CINEMATIC STRATEGY
+
+Prefer:
+
+- Optimized static architectural imagery.
+- Short authentic video clips.
+- Lightweight image-mask transitions.
+- Reduced perspective movement.
+- Natural stacked content.
+
+Disable expensive effects when device capability is insufficient.
+
+Use a shorter doorway sequence or remove pinning entirely.
+
+Ensure visitors can immediately navigate to practical information.
+
+Preserve the same creative identity even without advanced WebGL.
+
+The mobile experience must look independently art-directed.
+
+---
+
+# 58. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles.
+
+Implement:
+
+- Semantic HTML.
+- Logical heading hierarchy.
+- Keyboard navigation.
+- Skip link.
+- Visible focus indicators.
+- Sufficient contrast.
+- Meaningful alt text.
+- Accessible dialogs.
+- Accessible tabs.
+- Accessible mobile navigation.
+- Pause controls where required.
+- Reduced-motion support.
+
+Do not communicate essential content through canvas only.
+
+Do not require hover.
+
+Do not require animation completion.
+
+Provide static alternatives for dimensional scenes.
+
+Ensure restaurant information and reservation links work without JavaScript enhancements where feasible.
+
+---
+
+# 59. PERFORMANCE TARGETS
+
+Target:
+
+Lighthouse Performance:
+90+.
+
+Accessibility:
+95+.
+
+Best Practices:
+95+.
+
+SEO:
+95+.
+
+LCP:
+2.5 seconds or less.
+
+CLS:
+0.1 or less.
+
+Field INP:
+200ms or less.
+
+Animation target:
+Approaching 60 FPS on suitable devices.
+
+These are measurement targets, not guaranteed outcomes.
+
+Measure the production build.
+
+Record:
+
+- Initial JavaScript bundle.
+- Deferred WebGL bundle.
+- Model size.
+- Texture size.
+- Initial media payload.
+- Total page media.
+- Actual frame behaviour.
+- Main-thread blocking.
+- Memory usage.
+- Lighthouse results.
+
+Do not fabricate benchmarks.
+
+Do not report field metrics without actual field measurements.
+
+---
+
+# 60. QUALITY ADAPTATION
+
+Provide sensible rendering tiers.
+
+High capability:
+
+Full signature experience.
+
+Appropriate model quality.
+
+Controlled shadows.
+
+Medium capability:
+
+Reduced pixel ratio.
+
+Simplified materials.
+
+Reduced texture cost.
+
+Low capability:
+
+Photographic fallback.
+
+Lightweight CSS animations.
+
+Native scrolling when appropriate.
+
+Reduced-motion mode:
+
+Immediate content.
+
+Static architectural imagery.
+
+No scroll-controlled camera movement.
+
+No unnecessary parallax.
+
+All practical functionality preserved.
+
+Avoid continuous quality changes that cause visual instability.
+
+---
+
+# 61. LOCAL SEO
+
+Prepare appropriate SEO foundations.
+
+Potential search themes:
+
+ALT by Syah Udaipur.
+
+Contemporary dining in Udaipur.
+
+Restaurants near City Palace Udaipur.
+
+Experimental dining Udaipur.
+
+Food and beverage experiences in Udaipur.
+
+Use verified information only.
+
+Implement:
+
+- Unique titles.
+- Meta descriptions.
+- Open Graph metadata.
+- Canonical URLs.
+- Semantic headings.
+- Sitemap.
+- Robots configuration.
+- Restaurant structured data.
+- Meaningful internal links.
+- Descriptive image metadata.
+
+Do not invent review scores, awards, price ranges or opening hours.
+
+Keep independent concept previews private or restricted from indexing until authorized.
+
+---
+
+# 62. PRIVACY AND SECURITY
+
+Do not expose API keys.
+
+Do not collect unnecessary personal information.
+
+Do not implement fake payment or reservation flows.
+
+Use safe external links.
+
+Validate form inputs if a real enquiry integration is authorized.
+
+Do not send actual reservations during tests.
+
+Do not expose confidential files.
+
+Respect asset licensing.
+
+Do not add unauthorized tracking or analytics.
+
+---
+
+# 63. ANTI-AI-SLOP REQUIREMENTS
+
+Strictly avoid:
+
+Generic restaurant template structures.
+
+Generic black-and-gold luxury designs.
+
+Fake palace imagery.
+
+Unnecessary mandalas.
+
+Excessive ornamental borders.
+
+Random floating spheres.
+
+Glowing particles everywhere.
+
+AI-generated dishes.
+
+Fake chef portraits.
+
+Fabricated testimonials.
+
+Generic stock photography.
+
+Repetitive rounded cards.
+
+Excessive pill buttons.
+
+Purple technology gradients.
+
+Unnecessary glassmorphism.
+
+Overused scroll animations.
+
+Excessive custom cursors.
+
+Unnatural 3D materials.
+
+Heavy decorative WebGL scenes.
+
+Oversized disconnected headlines.
+
+Repeated section layouts.
+
+Prioritize:
+
+Authentic architectural imagery.
+
+Contemporary cultural expression.
+
+Original editorial typography.
+
+Cinematic composition.
+
+Fine photographic details.
+
+Meaningful motion.
+
+Accurate culinary representation.
+
+Precise spacing.
+
+Strong visual hierarchy.
+
+Excellent responsiveness.
+
+Practical restaurant information.
+
+Maintainable engineering.
+
+The website must look custom-designed for ALT.
+
+---
+
+# 64. BROWSER-BASED VISUAL INSPECTION
+
+Run the application.
+
+Use Playwright or available browser tools.
+
+Capture:
+
+Desktop hero.
+
+Architectural scene initial state.
+
+25% scroll state.
+
+50% scroll state.
+
+75% scroll state.
+
+Final architectural transition.
+
+Brand philosophy.
+
+The Culinary Atelier.
+
+Pasta Club feature.
+
+Fire sequence.
+
+Beverage laboratory.
+
+Menu cover.
+
+Actual menu.
+
+Restaurant atmosphere.
+
+Gallery.
+
+Visit page.
+
+Mobile navigation.
+
+Footer.
+
+Inspect the actual rendered output.
+
+Do not rely exclusively on source code inspection.
+
+Correct:
+
+Poor lighting.
+
+Awkward camera framing.
+
+Inaccurate perspective.
+
+Typography overlap.
+
+Unintended cropping.
+
+Alignment errors.
+
+Inconsistent spacing.
+
+Scroll jumps.
+
+Broken pinning.
+
+Unnecessary whitespace.
+
+Illegible text.
+
+---
+
+# 65. FUNCTIONAL TESTING
+
+Test:
+
+All routes.
+
+Navigation links.
+
+Reservation links.
+
+Phone links.
+
+Email links.
+
+Directions.
+
+Menu categories.
+
+Menu reader.
+
+Gallery controls.
+
+Mobile drawer.
+
+Keyboard navigation.
+
+Reduced-motion mode.
+
+WebGL unavailable.
+
+Model loading failure.
+
+Image loading failure.
+
+Video playback failure.
+
+Slow networks.
+
+Fast scrolling.
+
+Reverse scrolling.
+
+Repeated route navigation.
+
+Browser resizing.
+
+Orientation changes.
+
+Background tabs.
+
+GPU resource cleanup.
+
+Run:
+
+TypeScript checks.
+
+Lint.
+
+Production build.
+
+Playwright.
+
+Accessibility tests.
+
+Lighthouse.
+
+Test Chromium, WebKit and Firefox where available.
+
+Do not claim tests passed unless executed.
+
+---
+
+# 66. THREE REFINEMENT PASSES
+
+Pass 1 — Creative quality.
+
+Review:
+
+Brand differentiation.
+
+Architecture.
+
+Typography.
+
+Photography.
+
+Composition.
+
+Colour.
+
+Narrative.
+
+Pass 2 — Motion quality.
+
+Review:
+
+Camera movement.
+
+Scene continuity.
+
+Doorway transition.
+
+Fire transition.
+
+Menu interaction.
+
+Animation timing.
+
+Rendering quality.
+
+Pass 3 — Production quality.
+
+Review:
+
+Responsiveness.
+
+Performance.
+
+Accessibility.
+
+SEO.
+
+Functional behaviour.
+
+Memory cleanup.
+
+Error handling.
+
+Do not accept the first implementation.
+
+Use actual browser screenshots to guide refinements.
+
+---
+
+# 67. IMPLEMENTATION PHASES
+
+Phase 1:
+
+Inspect the repository, PDF and media assets.
+
+Verify business details.
+
+Phase 2:
+
+Deep reference research.
+
+MotionSites.
+
+Architectural websites.
+
+Cinematic restaurant websites.
+
+Specific component references.
+
+Phase 3:
+
+Creative direction.
+
+Section mapping.
+
+Design tokens.
+
+Typography.
+
+Responsive grids.
+
+Phase 4:
+
+Build the complete static website.
+
+Do not wait for advanced 3D assets before establishing the foundation.
+
+Phase 5:
+
+Prototype the architectural experience.
+
+Evaluate real-time 3D, layered photography, image sequence and video approaches.
+
+Phase 6:
+
+Implement GSAP and Lenis.
+
+Complete signature motion sequences.
+
+Build reduced-motion and mobile variants.
+
+Phase 7:
+
+Complete menu, kitchen, beverage, gallery, experience and visit sections.
+
+Phase 8:
+
+Optimize all media and application resources.
+
+Phase 9:
+
+Browser QA.
+
+Functional testing.
+
+Performance testing.
+
+Refinement.
+
+Phase 10:
+
+Final production build and documentation.
+
+---
+
+# 68. REQUIRED DOCUMENTATION
+
+Create concise:
+
+BUSINESS_RESEARCH.md
+
+DESIGN_RESEARCH.md
+
+DESIGN_DIRECTION.md
+
+DESIGN_SYSTEM.md
+
+MEDIA_INVENTORY.md
+
+3D_ASSET_PIPELINE.md
+
+MOTION_SYSTEM.md
+
+PERFORMANCE_REPORT.md
+
+QA_REPORT.md
+
+Document:
+
+Verified facts.
+
+Missing information.
+
+Reference URLs.
+
+Observed design principles.
+
+Original adaptations.
+
+Asset provenance.
+
+3D implementation decisions.
+
+Motion fallback behaviour.
+
+Actual performance results.
+
+Actual test results.
+
+Remaining limitations.
+
+Avoid documentation that unnecessarily duplicates source code.
+
+---
+
+# 69. CODEVIREL STUDIO SHOWCASE READINESS
+
+Prepare the visual implementation for a future vertical social media showcase.
+
+Format:
+
+9:16.
+
+1080 × 1920.
+
+Approximately 35–50 seconds.
+
+Suggested sequence:
+
+0–5 seconds:
+ALT brand and architectural threshold.
+
+5–12 seconds:
+Doorway depth and camera movement.
+
+12–18 seconds:
+Fire and culinary transition.
+
+18–25 seconds:
+Food and beverage editorial experience.
+
+25–32 seconds:
+Physical menu interaction.
+
+32–40 seconds:
+Restaurant atmosphere and mobile website.
+
+40–45 seconds:
+Reservation experience and Codevirel Studio concept attribution.
+
+Use actual browser recordings.
+
+Maintain normal website usability.
+
+Do not add artificial effects solely to improve a showcase recording.
+
+---
+
+# 70. INDEPENDENT PROPOSAL REQUIREMENTS
+
+This website is an independent Codevirel Studio proposal.
+
+Do not imply ALT commissioned or approved it unless confirmed.
+
+Keep preview access appropriately restricted.
+
+Do not impersonate the official restaurant.
+
+Do not publish business photography without required permission.
+
+Do not use Codevirel Studio branding as part of ALT's official identity.
+
+Clearly distinguish proposed copy and conceptual visuals from verified business information.
+
+---
+
+# 71. FINAL DELIVERABLES
+
+Deliver:
+
+Complete React + Vite website.
+
+Original ALT visual identity.
+
+Responsive design system.
+
+Premium editorial navigation.
+
+Immersive architectural hero.
+
+One meaningful dimensional signature experience.
+
+Cinematic culinary transitions.
+
+Brand philosophy section.
+
+Culinary journal.
+
+Pasta Club feature where supported.
+
+Fire sequence.
+
+Beverage laboratory.
+
+Interactive menu-cover experience.
+
+Functional menu.
+
+People and craftsmanship section.
+
+Authentic restaurant gallery.
+
+Visit page.
+
+Genuine reservation links.
+
+Optimized assets.
+
+GSAP and Lenis integration.
+
+WebGL fallback where applicable.
+
+Reduced-motion support.
+
+SEO foundation.
+
+Accessibility support.
+
+Production build.
+
+Actual test results.
+
+Actual performance measurements.
+
+Desktop screenshots.
+
+Tablet screenshots.
+
+Mobile screenshots.
+
+Research and implementation documentation.
+
+Remaining limitations.
+
+---
+
+# 72. FINAL ACCEPTANCE CRITERIA
+
+The implementation is complete only when:
+
+ALT has a recognizable visual identity.
+
+The website does not resemble EVO or earlier hospitality projects.
+
+The original ALT logo is preserved.
+
+The architectural experience is meaningful.
+
+The dimensional experience is visually convincing.
+
+The actual technique is accurately documented.
+
+No inaccurate virtual restaurant is presented as real.
+
+Culinary imagery remains authentic.
+
+The motion narrative feels cinematic.
+
+The website remains practical without animation.
+
+Desktop and tablet navigation remain visible.
+
+Mobile navigation is accessible.
+
+All important information is accessible without WebGL.
+
+The menu uses verified information.
+
+Reservations use genuine contact methods.
+
+No business information has been fabricated.
+
+Responsive layouts are visually refined.
+
+The website does not look like an AI-generated template.
+
+All major interactions are tested.
+
+Performance is measured.
+
+Memory cleanup is verified.
+
+The production build succeeds.
+
+Remaining issues are explicitly documented.
+
+---
+
+# 73. FINAL EXECUTION COMMAND
+
+Begin by inspecting every supplied source asset.
+
+Research ALT BY SYAH independently.
+
+Verify its relationship with Syah without confusing the two restaurant locations.
+
+Go deep into MotionSites.ai.
+
+Research architectural scroll experiences, cinematic websites, dimensional object interactions and fine-dining editorial references.
+
+Inspect the specified project case studies.
+
+Select specific React Bits, Aceternity, Codrops and 21st.dev components only when they contribute to the creative concept.
+
+Use all relevant installed Claude Code skills.
+
+Create a completely original visual identity for ALT.
+
+Build the architecture-led static experience first.
+
+Prototype the signature dimensional entrance.
+
+Choose the most appropriate 3D or cinematic technique based on authentic asset availability.
+
+Implement the complete website.
+
+Use meaningful GSAP scroll choreography and Lenis smooth scrolling.
+
+Create authentic culinary, beverage and restaurant storytelling.
+
+Make the menu practical and accessible.
+
+Optimize media and rendering performance.
+
+Inspect the actual website in the browser.
+
+Perform three refinement passes.
+
+Test all routes and functionality.
+
+Measure performance.
+
+Fix all significant visual and technical issues.
+
+Do not stop at planning.
+
+Do not stop after implementing the hero.
+
+Do not stop after creating animations.
+
+Finish the complete production-quality website.
+
+The final experience should feel like a contemporary culinary film, a beautifully designed editorial publication and a sophisticated restaurant website working together.
+
+ALT BY SYAH.
+
+Same soul.
+
+Fresh perspective.
+
+Through another door.
