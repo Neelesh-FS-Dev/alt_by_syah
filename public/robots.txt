@@ -1,0 +1,3 @@
+# Independent concept preview: not indexed until ALT BY SYAH authorises it.
+User-agent: *
+Disallow: /

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>ALT BY SYAH, Udaipur | Through Another Door</title>
+    <meta name="description" content="ALT BY SYAH, Udaipur. Contemporary dining and drinks: familiar ingredients presented through unexpected culinary approaches. Independent concept preview by Codevirel Studio." />
+    <!-- Independent concept preview: kept out of search until ALT authorises it. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#141310" />
+    <!-- Preload the hero photograph (largest element above the fold, mobile LCP). -->
+    <link rel="preload" as="image" type="image/avif" href="/media/stills/hero-doorway-800.avif" imagesrcset="/media/stills/hero-doorway-800.avif 800w, /media/stills/hero-doorway-1600.avif 1600w" imagesizes="100vw" fetchpriority="high" />
+    <meta property="og:title" content="ALT BY SYAH — Through Another Door" />
+    <meta property="og:description" content="Same soul. Fresh perspective. Contemporary dining in Udaipur." />
+    <meta property="og:type" content="website" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "ALT BY SYAH",
+        "telephone": "+91 96640 09640",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Ground Floor, 104, City Palace Road, Bhatiyani Chohatta, Silawatwari",
+          "addressLocality": "Udaipur",
+          "addressRegion": "Rajasthan",
+          "postalCode": "313001",
+          "addressCountry": "IN"
+        },
+        "sameAs": ["https://www.instagram.com/alt_by_syah/"]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Static first paint: the hero photograph is in the HTML, outside React's root, so it paints before the
+         JavaScript runs. On mount, Home.tsx moves this same element into the threshold section (no re-render). -->
+    <div id="hero-static" class="hero-static">
+      <picture class="threshold__photo">
+        <source type="image/avif" srcset="/media/stills/hero-doorway-800.avif 800w, /media/stills/hero-doorway-1600.avif 1600w" sizes="(min-width: 900px) 52vw, 100vw" />
+        <source type="image/webp" srcset="/media/stills/hero-doorway-800.webp 800w, /media/stills/hero-doorway-1600.webp 1600w" sizes="(min-width: 900px) 52vw, 100vw" />
+        <img src="/media/stills/hero-doorway-800.jpg" srcset="/media/stills/hero-doorway-800.jpg 800w, /media/stills/hero-doorway-1600.jpg 1600w" sizes="(min-width: 900px) 52vw, 100vw" alt="The carved wooden doors of ALT's entrance, open onto a stone stair and courtyard" fetchpriority="high" decoding="async" width="824" height="1254" />
+      </picture>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
